@@ -61,6 +61,7 @@ function render(m) {
     }
     case 0: return '[网页版无法显示的消息]';
     case 10: return flat(b.front_chain) || '[网页版无法显示的消息]'; // 贴背景等系统提示
+    case 11: return '[视频]';
     case 17: return '[语音通话]';
     default:
       unknown[t] = (unknown[t] || 0) + 1;
